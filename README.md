@@ -111,6 +111,21 @@ What does not exist yet — stated plainly:
 
 These are planned as a **"multi-city & localization"** step after M5 in the roadmap.
 
+### Proof: the same screen, two cities
+
+<table>
+  <tr>
+    <td align="center"><img src="ekranlar/kesfet-isparta.png" alt="Discover Isparta" width="260"></td>
+    <td align="center"><img src="ekranlar/kesfet-edirne.png" alt="Discover Edirne" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center">Isparta (pilot city)</td>
+    <td align="center">Edirne (second prototype city)</td>
+  </tr>
+</table>
+
+<sub>Design mockup with real places and real photos: every photo comes from Wikimedia Commons and is shown with its author and licence. Isparta is the pilot; Edirne shows how the same screen and data pipeline carry to another city.</sub>
+
 ## How it makes money (hypotheses to be tested)
 
 - **Clearly labelled sponsored content** — promotion whose sponsored nature is never hidden from the user.
@@ -393,6 +408,21 @@ Henüz olmayan — açıkça yazıyoruz:
 - Ülkeye özgü metin filtresi kuralları henüz genelleştirilmedi; şu an Türkiye telefon ve IBAN biçimlerini kapsıyor.
 
 Bunlar yol haritasında M5 sonrası **"multi-city & localization"** adımı olarak planlandı.
+
+### Kanıt: aynı ekran, iki şehir
+
+<table>
+  <tr>
+    <td align="center"><img src="ekranlar/kesfet-isparta.png" alt="Isparta'yı keşfet" width="260"></td>
+    <td align="center"><img src="ekranlar/kesfet-edirne.png" alt="Edirne'yi keşfet" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center">Isparta (pilot şehir)</td>
+    <td align="center">Edirne (ikinci prototip şehri)</td>
+  </tr>
+</table>
+
+<sub>Gerçek yerler ve gerçek fotoğraflarla tasarım maketi: her fotoğraf Wikimedia Commons'tan, yazarı ve lisansıyla gösterilir. Pilot şehir Isparta; Edirne aynı ekranın ve veri hattının başka bir şehre nasıl taşındığını gösterir.</sub>
 
 ## Nasıl gelir getirir? (test edilecek hipotezler)
 
