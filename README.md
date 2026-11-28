@@ -35,11 +35,14 @@ Isparta, Türkiye.</p>
 
 <sub>Design mockups with sample data: the places, prices and AI-generated example photos are illustrative and do not represent real businesses.</sub>
 
-### Working prototype (current build)
+<details>
+<summary><b>Working prototype (current build, earlier visual style)</b></summary>
 
 <p align="center"><img src="assets/demo.gif" alt="HOOP prototype demo" width="300"></p>
 
 <sub>The prototype that runs today (earlier visual style). Sample listings on the home and place screens use AI-generated example photos.</sub>
+
+</details>
 
 ## By the numbers
 
@@ -286,11 +289,14 @@ cevap verir: bugün nerede, kaça yerim; indirim nerede? Prototip Isparta'da den
 
 <sub>Örnek veriyle tasarım maketi: mekânlar, fiyatlar ve yapay zekâyla üretilmiş örnek fotoğraflar temsilîdir, gerçek işletmeleri göstermez.</sub>
 
-### Çalışan prototip (bugünkü sürüm)
+<details>
+<summary><b>Çalışan prototip (bugünkü sürüm, önceki görsel stil)</b></summary>
 
 <p align="center"><img src="assets/demo.gif" alt="HOOP prototip demosu" width="300"></p>
 
 <sub>Bugün çalışan prototip (önceki görsel stil). Ana ekran ve mekân sayfasındaki örnek mekânlarda yapay zekâyla üretilmiş örnek fotoğraflar kullanılır.</sub>
+
+</details>
 
 ## Rakamlarla
 
