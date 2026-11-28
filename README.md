@@ -16,7 +16,7 @@ Isparta, Türkiye.</p>
 - 🛡️ **Designed against fake reviews:** no fabricated seed reviews, owners cannot delete reviews, one review per person per place.
 - 🏙️ **A super-app that starts with one question:** priced menus and discounts first; barbershops, taxis and classifieds are next in line.
 
-### Design direction (target for the app, M1)
+### v1 focus: food prices (design target, M1)
 
 <table>
   <tr>
@@ -43,6 +43,35 @@ Isparta, Türkiye.</p>
 <sub>The prototype that runs today (earlier visual style). Sample listings on the home and place screens use AI-generated example photos.</sub>
 
 </details>
+
+## Vision: one city, one app
+
+v1 stays focused on food prices. The same app, account and trust rules are designed to carry the next services, one at a time, in the order of the roadmap.
+
+<table>
+  <tr>
+    <td align="center"><img src="ekranlar/vizyon-ana.png" alt="Home: one account, every service" width="230"></td>
+    <td align="center"><img src="ekranlar/vizyon-berber.png" alt="Barbershop booking" width="230"></td>
+    <td align="center"><img src="ekranlar/vizyon-taksi.png" alt="Taxi guide (stands, fare ranges)" width="230"></td>
+  </tr>
+  <tr>
+    <td align="center">Home: one account, every service</td>
+    <td align="center">Barbershop booking</td>
+    <td align="center">Taxi guide (stands, fare ranges)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="ekranlar/vizyon-ev.png" alt="Rooms & dorms" width="230"></td>
+    <td align="center"><img src="ekranlar/vizyon-etkinlik.png" alt="Events this week" width="230"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">Rooms & dorms</td>
+    <td align="center">Events this week</td>
+    <td align="center"></td>
+  </tr>
+</table>
+
+<sub>Concept screens, not built yet. Sample data and AI-generated example photos; they do not represent real businesses. Every service follows the same rules as food: dated prices with a source, verified reviews or owners, one account. HOOP does not take payments and does not dispatch cars.</sub>
 
 ## By the numbers
 
@@ -270,7 +299,7 @@ cevap verir: bugün nerede, kaça yerim; indirim nerede? Prototip Isparta'da den
 - 🛡️ **Sahte yoruma karşı tasarım:** uydurma tohum yorum yok, esnaf yorum silemez, kişi başı tek yorum.
 - 🏙️ **Tek soruyla başlayan, her şehre uyarlanabilir süper uygulama:** fiyatlı menü ve indirimle başlar; berber, taksi, ilanlar kapıda bekliyor.
 
-### Tasarım yönü (uygulamanın hedefi, M1)
+### v1 odağı: yemek fiyatları (tasarım hedefi, M1)
 
 <table>
   <tr>
@@ -297,6 +326,35 @@ cevap verir: bugün nerede, kaça yerim; indirim nerede? Prototip Isparta'da den
 <sub>Bugün çalışan prototip (önceki görsel stil). Ana ekran ve mekân sayfasındaki örnek mekânlarda yapay zekâyla üretilmiş örnek fotoğraflar kullanılır.</sub>
 
 </details>
+
+## Vizyon: tek şehir, tek uygulama
+
+v1'in odağı yemek fiyatları. Aynı uygulama, aynı hesap ve aynı güven kuralları sıradaki hizmetleri yol haritasındaki sırayla, tek tek taşıyacak şekilde tasarlandı.
+
+<table>
+  <tr>
+    <td align="center"><img src="ekranlar/vizyon-ana.png" alt="Ana ekran: tek hesap, tüm hizmetler" width="230"></td>
+    <td align="center"><img src="ekranlar/vizyon-berber.png" alt="Berber randevusu" width="230"></td>
+    <td align="center"><img src="ekranlar/vizyon-taksi.png" alt="Taksi rehberi (duraklar, ücret aralığı)" width="230"></td>
+  </tr>
+  <tr>
+    <td align="center">Ana ekran: tek hesap, tüm hizmetler</td>
+    <td align="center">Berber randevusu</td>
+    <td align="center">Taksi rehberi (duraklar, ücret aralığı)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="ekranlar/vizyon-ev.png" alt="Ev & yurt ilanları" width="230"></td>
+    <td align="center"><img src="ekranlar/vizyon-etkinlik.png" alt="Bu hafta etkinlikler" width="230"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">Ev & yurt ilanları</td>
+    <td align="center">Bu hafta etkinlikler</td>
+    <td align="center"></td>
+  </tr>
+</table>
+
+<sub>Konsept ekranlar, henüz yapılmadı. Örnek veri ve yapay zekâyla üretilmiş örnek fotoğraflar; gerçek işletmeleri göstermez. Her hizmette yemekteki kurallar geçerli: tarihli ve kaynaklı fiyat, doğrulanmış yorum ya da sahip, tek hesap. HOOP ödeme almaz, araç çağırmaz.</sub>
 
 ## Rakamlarla
 
