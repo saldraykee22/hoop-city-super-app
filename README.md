@@ -16,25 +16,30 @@ Isparta, Türkiye.</p>
 - 🛡️ **Designed against fake reviews:** no fabricated seed reviews, owners cannot delete reviews, one review per person per place.
 - 🏙️ **A super-app that starts with one question:** priced menus and discounts first; barbershops, taxis and classifieds are next in line.
 
-<p align="center"><img src="assets/demo.gif" alt="HOOP demo" width="300"></p>
+### Design direction (target for the app, M1)
 
 <table>
   <tr>
-    <td align="center"><img src="ekranlar/ana.png" alt="Home screen" width="200"></td>
-    <td align="center"><img src="ekranlar/ara.png" alt="Search and filters" width="200"></td>
-    <td align="center"><img src="ekranlar/gez.png" alt="Places to visit" width="200"></td>
-    <td align="center"><img src="ekranlar/berber.png" alt="Barbershop booking prototype" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-ana.png" alt="Home" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-ana-2.png" alt="Nearby places with prices" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-mekan.png" alt="Place page" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-mekan-2.png" alt="Menu, discount and review" width="200"></td>
   </tr>
   <tr>
-    <td align="center">Home</td>
-    <td align="center">Search and filters</td>
-    <td align="center">Places to visit</td>
-    <td align="center">Barbershop booking<br><sub>prototype module, outside v1 scope; listings are sample data</sub></td>
+    <td align="center">Home: today's deals, under 100 ₺</td>
+    <td align="center">Nearby, with prices and freshness</td>
+    <td align="center">Place page</td>
+    <td align="center">Menu prices, discount, verified review</td>
   </tr>
 </table>
 
-<sub>The businesses and photos shown on the home screen and place pages are sample listings with
-AI-generated example photos. They do not represent real businesses.</sub>
+<sub>Design mockups with sample data: the places, prices and AI-generated example photos are illustrative and do not represent real businesses.</sub>
+
+### Working prototype (current build)
+
+<p align="center"><img src="assets/demo.gif" alt="HOOP prototype demo" width="300"></p>
+
+<sub>The prototype that runs today (earlier visual style). Sample listings on the home and place screens use AI-generated example photos.</sub>
 
 ## By the numbers
 
@@ -262,25 +267,30 @@ cevap verir: bugün nerede, kaça yerim; indirim nerede? Prototip Isparta'da den
 - 🛡️ **Sahte yoruma karşı tasarım:** uydurma tohum yorum yok, esnaf yorum silemez, kişi başı tek yorum.
 - 🏙️ **Tek soruyla başlayan, her şehre uyarlanabilir süper uygulama:** fiyatlı menü ve indirimle başlar; berber, taksi, ilanlar kapıda bekliyor.
 
-<p align="center"><img src="assets/demo.gif" alt="HOOP demo" width="300"></p>
+### Tasarım yönü (uygulamanın hedefi, M1)
 
 <table>
   <tr>
-    <td align="center"><img src="ekranlar/ana.png" alt="Ana ekran" width="200"></td>
-    <td align="center"><img src="ekranlar/ara.png" alt="Arama ve filtre" width="200"></td>
-    <td align="center"><img src="ekranlar/gez.png" alt="Gezilecek yerler" width="200"></td>
-    <td align="center"><img src="ekranlar/berber.png" alt="Berber randevusu prototipi" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-ana.png" alt="Ana ekran" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-ana-2.png" alt="Fiyatlı yakındaki mekânlar" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-mekan.png" alt="Mekân sayfası" width="200"></td>
+    <td align="center"><img src="ekranlar/tasarim-mekan-2.png" alt="Menü, indirim ve yorum" width="200"></td>
   </tr>
   <tr>
-    <td align="center">Ana ekran</td>
-    <td align="center">Arama ve filtre</td>
-    <td align="center">Gezilecek yerler</td>
-    <td align="center">Berber randevusu<br><sub>prototip modülü, v1 kapsamı dışında; işletmeler örnek veridir</sub></td>
+    <td align="center">Ana ekran: bugün indirimde, 100 ₺ altı</td>
+    <td align="center">Yakındakiler: fiyat ve tazelik</td>
+    <td align="center">Mekân sayfası</td>
+    <td align="center">Menü fiyatları, indirim, doğrulanmış yorum</td>
   </tr>
 </table>
 
-<sub>Ana ekran ve mekân görüntülerindeki işletmeler ve fotoğraflar ÖRNEKTİR; yapay zekâyla üretilmiş
-örnek fotoğraflar kullanılır. Gerçek işletmeleri temsil etmez.</sub>
+<sub>Örnek veriyle tasarım maketi: mekânlar, fiyatlar ve yapay zekâyla üretilmiş örnek fotoğraflar temsilîdir, gerçek işletmeleri göstermez.</sub>
+
+### Çalışan prototip (bugünkü sürüm)
+
+<p align="center"><img src="assets/demo.gif" alt="HOOP prototip demosu" width="300"></p>
+
+<sub>Bugün çalışan prototip (önceki görsel stil). Ana ekran ve mekân sayfasındaki örnek mekânlarda yapay zekâyla üretilmiş örnek fotoğraflar kullanılır.</sub>
 
 ## Rakamlarla
 
