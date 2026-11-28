@@ -1,16 +1,266 @@
+<p align="center"><img src="assets/kapak-en.png" alt="HOOP" width="100%"></p>
+
+<p align="center"><b>English</b> · <a href="#türkçe">Türkçe</a></p>
+
+<p align="center"><b>Where to eat, at what price — kept current, in your city.</b><br>
+HOOP is a city super-app designed to work in any city. Its first version answers one question well:
+where can I eat today, at what price, and where is the discount? The prototype is being tested in
+Isparta, Türkiye.</p>
+
+<p align="center"><a href="mailto:alperyusufkesici@outlook.com?subject=HOOP%20demo%20request">Request a demo</a></p>
+
+> [!NOTE]
+> The source code is closed. This repository is the product showcase; get in touch for a demo or collaboration.
+
+- 💸 **Current prices, with a date:** every price shows when it was last updated and where it came from — no menus from months ago.
+- 🛡️ **Designed against fake reviews:** no fabricated seed reviews, owners cannot delete reviews, one review per person per place.
+- 🏙️ **A super-app that starts with one question:** priced menus and discounts first; barbershops, taxis and classifieds are next in line.
+
+<p align="center"><img src="assets/demo.gif" alt="HOOP demo" width="300"></p>
+
+<table>
+  <tr>
+    <td align="center"><img src="ekranlar/ana.png" alt="Home screen" width="200"></td>
+    <td align="center"><img src="ekranlar/ara.png" alt="Search and filters" width="200"></td>
+    <td align="center"><img src="ekranlar/gez.png" alt="Places to visit" width="200"></td>
+    <td align="center"><img src="ekranlar/berber.png" alt="Barbershop booking prototype" width="200"></td>
+  </tr>
+  <tr>
+    <td align="center">Home</td>
+    <td align="center">Search and filters</td>
+    <td align="center">Places to visit</td>
+    <td align="center">Barbershop booking<br><sub>prototype module, outside v1 scope; listings are sample data</sub></td>
+  </tr>
+</table>
+
+<sub>The businesses and photos shown on the home screen and place pages are sample listings with
+AI-generated example photos. They do not represent real businesses.</sub>
+
+## By the numbers
+
+<table>
+  <tr>
+    <td align="center"><h3>1,622</h3>places in the pilot city</td>
+    <td align="center"><h3>14</h3>categories</td>
+    <td align="center"><h3>42</h3>sights</td>
+    <td align="center"><h3>118</h3>automated tests</td>
+  </tr>
+</table>
+
+## Why HOOP?
+
+- In map apps, prices are either missing or months out of date.
+- Price information is scattered across social media comments, screenshots and word of mouth.
+- Even when a business has a menu, it is unclear whether it is current, how big the portion is, or whether there is a student discount.
+
+HOOP tries to close that gap in a single structured place. Maps and directions are deliberately not HOOP's job: the user is handed over to Google Maps with one tap.
+
+## Built for any city
+
+**Pilot city: Isparta, Türkiye** — a university city where the prototype is being tried out. Isparta is the pilot, not the product definition.
+
+Why the design carries over to other cities:
+
+- The data pipeline works on OpenStreetMap's worldwide, standard tags (`amenity`, `shop`, `tourism`…). A new city starts with the same import, changing only the region.
+- The category tree is independent of any city.
+- The rules for prices, reviews, ownership and trust are not city-specific.
+- The stack is built on open-source components (Supabase/PostgreSQL) and can be hosted per region.
+
+What does not exist yet — stated plainly:
+
+- No multi-city field in the database yet.
+- No interface language support yet; the UI is Turkish only.
+- Country-specific text-filter rules are not generalised yet; they currently cover Turkish phone and IBAN formats.
+
+These are planned as a **"multi-city & localization"** step after M5 in the roadmap.
+
+## How it makes money (hypotheses to be tested)
+
+- **Clearly labelled sponsored content** — promotion whose sponsored nature is never hidden from the user.
+- **Promoted business page** — a package where a business enriches its own page.
+- **Photo/video production package** — on-site shooting and content production for a business.
+
+**Not validated yet.** None of these three models has been tested; none is verified revenue, a partnership or investment.
+
+## Roadmap
+
+| Step | Work | Status |
+|---|---|---|
+| M0 | Supabase schema + RLS + business/admin web panel skeleton | 🔄 schema, RLS, rating calculation and text filter ready; review rules and panels next |
+| M1 | React Native app, read-only: home screen, list, place page (with OSM data) | ⏳ |
+| M2 | Account, favourites, reviews, "price changed" reports, measurement counter | ⏳ |
+| M3 | Field: priced menus and photos for 20–30 places, ownership claims with 3–5 businesses | ⏳ |
+| M4 | Closed test: Play internal testing + TestFlight, 30 students | ⏳ |
+| M5 | 4-week pilot and retention measurement | ⏳ |
+
+## Status
+
+- **What exists:** a working WebView prototype (place guide, places to visit, city information, barbershop booking demo) and a real app skeleton built on top of it — Expo/React Native mobile app, Supabase schema + RLS policies, a database test harness, review rules and a text filter.
+- **What does not exist yet:** publishing. The app is not in any store and has not been opened to real users; there are no users. Business/admin panels and field price data are the next tasks.
+- **Next pilot:** priced menus and photos for 20–30 places will be collected in the field, ownership claims tried with 3–5 businesses, and a 4-week pilot run with 30 students in a closed test. Pilot criteria: 100 people open the app, at least 30% of them return in the second week, and prices are current in at least 20 places.
+
+<details>
+<summary><b>v1 scope</b> — what is in, and what is deliberately out</summary>
+
+### In
+
+1. **Home screen** — search, service grid, rails and shelves; content fills in around the first service ("on discount today", "under 100 TL", "recently added prices").
+2. **Place list + search + filters** — category, price range, "has student discount", "open now" (only for places whose hours are verified).
+3. **Place page** — photos, menu and prices (every price shows its last-updated date and source), discounts, opening hours, selectable/copyable contact details, a "Directions / view on Google" link, rating and reviews.
+4. **Account** — sign-in with email (magic link) and Google. SMS sign-in is left out of v1 because it costs money.
+5. **Favourites.**
+6. **Reviews + ratings** — details in the Trust design section.
+7. **"Price changed" reports** — the user reports with one tap; the record lands with the business and the admin.
+8. **Business panel (web)** — claiming a business, updating menu/prices/discounts/photos/hours, replying to reviews. Not a separate app; designed generically so barbershop booking can be added later.
+9. **Admin panel** — ownership approval, review/complaint queue, content removal.
+10. **Measurement** — a counter that holds no personal data: daily/weekly opens, return visits the following week, which screen. This is the only retention measure.
+11. Low-cost additions: on-call pharmacy link, emergency numbers, places to visit.
+
+### Deliberately out
+
+- Barbershop booking, taxis, housing/dorm listings, second-hand goods, event calendar, ordering, payment, maps.
+- Push notifications (a v1.1 candidate) — first measure whether people come back on their own.
+- User-entered prices — only "changed" reports exist, keeping the moderation load low.
+- Occupancy indicator: business/user reporting was found open to abuse; only a passive, aggregated and privacy-compliant design will be considered later.
+
+Rationale for these scope decisions: every extra feature means more data to verify and more moderation. v1 chose to answer one question well.
+
+</details>
+
+<details>
+<summary><b>Trust design</b> — honesty in reviews, prices and photos</summary>
+
+The biggest risk for city guide products is that the content loses its value from day one: fake reviews, copied photos, prices from a year ago. HOOP turned this into a product rule.
+
+**Review rules**
+- Only signed-in users can write reviews; **one review per person per place** (editable, with a visible date).
+- Ratings are 1–5 with short student-oriented tags: value for money, portion, taste, cleanliness, speed. Text is optional.
+- A business account cannot review or rate its own place; it can only reply.
+- A business **cannot remove** a review — it can only report and reply. This is the foundation of trust.
+
+**Measures against fake reviews** (design decisions; the 24-hour, daily limit and 3-report rules enter the database in the next step)
+- New accounts cannot write reviews for the first 24 hours; there is a daily review limit.
+- Optional **"visit verified"** badge: shown on the review of a user who scanned the HOOP QR code at the place. No location permission is requested.
+- Average ratings are weighted toward the last six months; a place with fewer than 5 reviews shows "new" instead of a rating.
+- Every review has a "report" action (insult, irrelevant, fake, personal information); a review receiving 3 reports is hidden pending review.
+- A simple profanity/phone/IBAN filter warns before publishing.
+
+**No fabricated seed reviews.** If there are no reviews, "be the first to write one" is shown. In the real app, no sample or fake review, rating or campaign is ever written for any place or business; this is binding across all repository rules. (The barbershop module in the old prototype uses design data labelled "sample business" on screen; it is not carried into the real app.)
+
+**Price and photo honesty**
+- Every price shows its **last-updated date and source** (business / HOOP / user suggestion) on the product surface.
+- Google photos are never copied: copyright belongs to the photographer and scraping violates the terms. Photos can only be our own shots or uploaded by the business.
+- Externally sourced images are shown with licence information (author/licence/source/date); if a representative image is used, this is stated once on screen.
+
+Legal work is part of the design too: hosting user content brings "hosting provider" obligations under Turkish Law 5651; for Turkish data protection law (KVKK) the privacy notice, account deletion and retention periods; and the terms of use + review rules page are tracked as items to complete before publishing.
+
+</details>
+
+<details>
+<summary><b>Architecture</b> — components and technology choices</summary>
+
+```mermaid
+flowchart TB
+    subgraph Client["Client"]
+        RN["Mobile app<br/>React Native (Expo, TypeScript)<br/>Android first, iOS compatible"]
+        EP["Business web panel<br/>(menu, prices, discounts, photos, replies)"]
+        YP["Admin panel<br/>(ownership approval, moderation queue)"]
+        WEB["WebView prototype<br/>(legacy, kept as reference)"]
+    end
+
+    subgraph Data["Data and access control"]
+        SB["Supabase / PostgreSQL<br/>schema + RLS policies<br/>+ review rules (triggers and functions)"]
+    end
+
+    subgraph Pipeline["Data pipeline"]
+        OSM["OpenStreetMap<br/>1,622 records / 14 groups"]
+        GEZ["Places to visit<br/>42 places, licensed Commons photos"]
+        SAHA["Field data<br/>priced menus, business photos"]
+    end
+
+    RN -->|read/write, user JWT| SB
+    EP -->|own business only| SB
+    YP -->|moderation and approval| SB
+    WEB -.->|legacy prototype| SB
+    OSM --> SB
+    GEZ --> SB
+    SAHA --> SB
+```
+
+| Layer | Technology | Why |
+|---|---|---|
+| Mobile | React Native + Expo (SDK 58), TypeScript | One codebase for Android + iOS; Android-first development, iOS compatibility preserved in code |
+| Database / access control | Supabase (PostgreSQL), row-level security (RLS) | Permissions are enforced in the database: a business can only change its own listing, a user only their own reviews/favourites |
+| Business rules | PostgreSQL constraints, triggers and functions | Review rules are not left to the application layer. Enforced in the database today: one review per person per place. Next: 24-hour wait, daily limit, hiding after 3 reports |
+| Panels | Web (on top of Supabase) | No separate app cost; business and admin roles live in the same database |
+| Measurement | Anonymous counter table | Retention measurement without collecting personal data (KVKK) |
+| Legacy prototype | WebView + plain JavaScript | Built for fast validation; the source is kept as reference and not carried into the product |
+
+The infrastructure choice is deliberate: development and closed testing run on Supabase cloud; because it is open source, it can move to our own servers without code changes. For the real launch, hosting in Türkiye is planned (due to KVKK conditions on transfers abroad).
+
+</details>
+
+<details>
+<summary><b>Data and licences</b> — where it came from, what is missing</summary>
+
+- **1,622 records** from OpenStreetMap, normalised under **14 groups**. The category tree (food & drink, health, accommodation, transport, finance, official, shopping, personal care, education, sports, parks & nature, sights, worship, other services) is the single binding schema that feeds both the data and the interface.
+- **42 places to visit** are recorded; some carry licensed Wikimedia Commons photos, the rest representative images. Each photo's licence/source information is kept in the data.
+- OSM data is only a starting list: fields such as address, hours and phone are partly missing (e.g. taxi and dorm records are weak in OSM). There is no price data at all — prices will come from the field and from businesses.
+- Business information enrichment was done only from the businesses' own/official sites; no data was taken or copied from Google, Yandex or food delivery platforms.
+- The free route is a deliberate choice: no paid place/time data API was purchased. Real coverage can only fill in through business applications.
+
+**In this repository:** the listings and photos shown in the screenshots are sample listings with AI-generated example photos; they do not represent real businesses.
+
+**Data sources and licences:** Place data © OpenStreetMap contributors, under the [ODbL](https://opendatacommons.org/licenses/odbl/) licence. Sightseeing photos come from [Wikimedia Commons](https://commons.wikimedia.org/); each photo's author and licence are shown next to the photo in the app.
+
+</details>
+
+<details>
+<summary><b>Tests</b> — 118 automated tests</summary>
+
+**118 automated tests, all passing** (as of 2026-11-28, no skipped tests):
+
+| Area | Tests |
+|---|---|
+| Database schema and constraints (tables, RLS enabled, rating 1–5, price, photo licence, personal-data-free counter) | 20 |
+| Permissions / RLS (with real user and anonymous roles: a business cannot touch someone else's listing, cannot review its own, cannot delete reviews, nobody can make themselves an admin…) | 33 |
+| One-review rule | 4 |
+| The test harness itself (isolation, is RLS really active) | 6 |
+| Review text filter (phone, IBAN validation, e-mail, disguised profanity; no false alarms on innocent text; 2 mutation tests) | 42 |
+| Rating calculation (weighted toward the last 6 months, no rating with few reviews) | 7 |
+| Turkish character conversions (İ/ı) | 6 |
+
+</details>
+
+<details>
+<summary><b>Engineering approach</b> — agent-built, human-supervised</summary>
+
+The project runs on a pipeline where a single developer carries out autonomous development with AI agents. The method is not "the agent writes, the human hopes":
+
+- **Written, binding rules.** The repository has a rule file for agents: do not touch anything outside scope, never write secrets, never produce fabricated data, dark theme is mandatory, keep iOS compatibility, hold no personal data, no skipping tests (empty tests, `skip` and deleting tests are not acceptable), never rewrite a migration file retroactively, RLS is mandatory on every new table.
+- **Supervisor review.** Work is split into small pieces, each piece is defined by a test, the agent delivers, and the supervisor independently checks the tests and the diff. Acceptance is based on working behaviour, not on the story told.
+- **Test-gated acceptance.** The database layer is exercised on real PostgreSQL with a pytest harness that runs without root/sudo/Docker; the tests mimic Supabase's roles and `auth` schema so that RLS policies are genuinely tested (tests run as the user role, since a superuser bypasses RLS). A piece of work is not considered delivered if a single check command returns a non-zero code.
+- **Separated pure business logic.** Sorting, filtering, rating calculation and the text filter live in pure TypeScript modules independent of React Native; screen components stay thin.
+- **Rule to stop on ambiguity.** When a product decision, scope change, legal text or paid service is required, the agent does not decide on its own; it reports the work as blocked.
+
+</details>
+
+## Türkçe
+
 <p align="center"><img src="assets/kapak.png" alt="HOOP" width="100%"></p>
 
-<p align="center"><b>Isparta'dan başlayan, öğrenciye fiyatı söyleyen şehir uygulaması.</b><br>
-HOOP ilk sürümde tek soruya iyi cevap verir: bugün nerede, kaça yerim; indirim nerede?</p>
+<p align="center"><b>Nerede, kaça yerim — güncel hâliyle, kendi şehrinde.</b><br>
+HOOP her şehre uyarlanabilir bir şehir süper uygulaması olarak tasarlandı. İlk sürümde tek soruya iyi
+cevap verir: bugün nerede, kaça yerim; indirim nerede? Prototip Isparta'da deneniyor.</p>
 
-<p align="center"><a href="mailto:alperyusufkesici@outlook.com?subject=HOOP%20demo%20iste%C4%9Fi">Demo iste</a> · <a href="#english-summary">English summary</a></p>
+<p align="center"><a href="mailto:alperyusufkesici@outlook.com?subject=HOOP%20demo%20iste%C4%9Fi">Demo iste</a></p>
 
 > [!NOTE]
 > Kaynak kodu kapalıdır. Bu repo ürünün vitrinidir; demo veya iş birliği için iletişime geçin.
 
 - 💸 **Güncel fiyat, tarihiyle:** her fiyatın yanında son güncelleme tarihi ve kaynağı görünür; aylar öncesinden kalma menü yok.
 - 🛡️ **Sahte yoruma karşı tasarım:** uydurma tohum yorum yok, esnaf yorum silemez, kişi başı tek yorum.
-- 🏙️ **Tek şehirden başlayan süper uygulama:** Isparta'da fiyatlı menü ve indirimle başlar; berber, taksi, ilanlar kapıda bekliyor.
+- 🏙️ **Tek soruyla başlayan, her şehre uyarlanabilir süper uygulama:** fiyatlı menü ve indirimle başlar; berber, taksi, ilanlar kapıda bekliyor.
 
 <p align="center"><img src="assets/demo.gif" alt="HOOP demo" width="300"></p>
 
@@ -29,11 +279,14 @@ HOOP ilk sürümde tek soruya iyi cevap verir: bugün nerede, kaça yerim; indir
   </tr>
 </table>
 
+<sub>Ana ekran ve mekân görüntülerindeki işletmeler ve fotoğraflar ÖRNEKTİR; yapay zekâyla üretilmiş
+örnek fotoğraflar kullanılır. Gerçek işletmeleri temsil etmez.</sub>
+
 ## Rakamlarla
 
 <table>
   <tr>
-    <td align="center"><h3>1.622</h3>mekân kaydı</td>
+    <td align="center"><h3>1.622</h3>pilot şehirde mekân kaydı</td>
     <td align="center"><h3>14</h3>kategori</td>
     <td align="center"><h3>42</h3>gezilecek yer</td>
     <td align="center"><h3>118</h3>otomatik test</td>
@@ -47,6 +300,25 @@ HOOP ilk sürümde tek soruya iyi cevap verir: bugün nerede, kaça yerim; indir
 - İşletmenin menüsü varsa bile güncel mi, porsiyon ne kadar, öğrenci indirimi var mı — belli değil.
 
 HOOP bu boşluğu tek bir yapılandırılmış yerde kapatmayı deniyor. Harita ve yol tarifi bilinçli olarak HOOP'un işi değil: kullanıcı tek dokunuşla Google Haritalar'a devredilir.
+
+## Her şehre uyarlanabilir
+
+**Pilot şehir: Isparta, Türkiye** — bir üniversite şehri; prototip burada deneniyor. Isparta pilot, ürünün tanımı değil.
+
+Tasarımın başka şehirlere taşınmasının nedeni:
+
+- Veri hattı OpenStreetMap'in dünya çapında standart etiketleriyle (`amenity`, `shop`, `tourism`…) çalışıyor. Yeni şehir aynı içe aktarmayla, yalnız bölge değiştirilerek başlar.
+- Kategori ağacı şehirden bağımsız.
+- Fiyat, yorum, sahiplik ve güven kuralları şehre özgü değil.
+- Altyapı açık kaynak bileşenlerle (Supabase/PostgreSQL) kurulu; bölgeye göre barındırılabilir.
+
+Henüz olmayan — açıkça yazıyoruz:
+
+- Veritabanında çoklu şehir alanı henüz yok.
+- Arayüz dil desteği henüz yok; arayüz şu an yalnız Türkçe.
+- Ülkeye özgü metin filtresi kuralları henüz genelleştirilmedi; şu an Türkiye telefon ve IBAN biçimlerini kapsıyor.
+
+Bunlar yol haritasında M5 sonrası **"multi-city & localization"** adımı olarak planlandı.
 
 ## Nasıl gelir getirir? (test edilecek hipotezler)
 
@@ -183,6 +455,8 @@ Altyapı kararı bilinçli: geliştirme ve kapalı test Supabase bulutunda; aç�
 - İşletme bilgisi zenginleştirmesi yalnız işletmelerin kendi/resmî sitelerinden yapıldı; Google, Yandex veya yemek platformlarından veri alınmadı/kopyalanmadı.
 - Ücretsiz yol bilinçli tercih: ücretli yer/zaman verisi API'si satın alınmadı. Gerçek kapsam ancak işletme başvurusuyla dolar.
 
+**Bu repoda:** ekran görüntülerindeki işletmeler ve fotoğraflar örnektir; yapay zekâyla üretilmiş örnek fotoğraflar kullanılır. Gerçek işletmeleri temsil etmez.
+
 **Veri kaynakları ve lisanslar:** Mekân verisi © OpenStreetMap katkıcıları, [ODbL](https://opendatacommons.org/licenses/odbl/) lisansıyla. Gezilecek yer fotoğrafları [Wikimedia Commons](https://commons.wikimedia.org/) kaynaklıdır; her fotoğrafın yazarı ve lisansı uygulamada fotoğrafın yanında gösterilir.
 
 </details>
@@ -217,19 +491,7 @@ Proje, tek geliştiricinin yapay zekâ ajanlarıyla otonom geliştirme yürütt�
 
 </details>
 
-## İletişim
+## Contact · İletişim
 
-<p align="center"><b>Demo veya iş birliği için yazın.</b><br>
+<p align="center"><b>Demo or collaboration — get in touch. / Demo veya iş birliği için yazın.</b><br>
 <a href="mailto:alperyusufkesici@outlook.com">alperyusufkesici@outlook.com</a> · <a href="https://github.com/saldraykee22">GitHub @saldraykee22</a></p>
-
-## English summary
-
-HOOP is an early-stage city super-app prototype starting in Isparta, Türkiye. Its first version answers one question well: *where can a student eat, at what price, and where are the discounts today?*
-
-- **Product:** searchable place list with filters, place pages showing menu prices with the last-updated date and source, student discounts, opening hours, reviews.
-- **Trust by design:** one review per user per place (enforced today), a 24-hour wait for new accounts (planned), QR-based "visit verified" badge (no location permission), ratings weighted toward the last six months, no owner deletion of reviews, and **no fabricated seed reviews** ever. Prices always carry a date and source; Google photos are never copied.
-- **Architecture:** React Native (Expo, TypeScript) mobile app, Supabase/PostgreSQL with row-level security enforcing all access rules, database-level review rules (one review per user per place today; waiting period and daily limits next), web panels for business owners and admins, OpenStreetMap-derived seed data (1,622 records across 14 categories, 42 sightseeing entries with licensed Commons photos), and a legacy WebView prototype kept as reference.
-- **Engineering:** autonomous AI-agent development under written repo rules, with a supervising engineer and test-gated acceptance: 118 automated tests, all passing (63 database/RLS tests on real PostgreSQL roles, 55 pure-TypeScript business-logic tests), plus type checks.
-- **Status:** working prototype plus a real app skeleton. Not published, no users yet; a 20–30 place field pilot is the next step.
-
-Source code is closed. This repository is a showcase; contact **alperyusufkesici@outlook.com** for a demo or collaboration.
